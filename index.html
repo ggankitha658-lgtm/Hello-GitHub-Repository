@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Car Website</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<header>
+    <h1>AUTO CAR</h1>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section id="home" class="hero">
+    <h2>Welcome to Auto Car</h2>
+    <p>Your Trusted Car Showroom and Service Center</p>
+    <button onclick="showMessage()">Explore Cars</button>
+</section>
+
+<section class="logo">
+    <h2>Our Car Designs</h2>
+    <img src="/static/car.png" alt="Car logo collection">
+</section>
+
+<section id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+        <div class="card">
+            <h3>Car Showroom</h3>
+            <p>Explore our car collection.</p>
+        </div>
+        <div class="card">
+            <h3>Car Cleaning</h3>
+            <p>Professional car cleaning.</p>
+        </div>
+        <div class="card">
+            <h3>Car Garage</h3>
+            <p>Car maintenance and repair.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <form id="contactForm">
+        <input id="name" placeholder="Your Name" required>
+        <input id="email" type="email" placeholder="Your Email" required>
+        <textarea id="message" placeholder="Your Message" required></textarea>
+        <button type="submit">Submit</button>
+    </form>
+    <p id="result"></p>
+</section>
+
+<footer>
+    <p>© 2026 Auto Car Website</p>
+</footer>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
